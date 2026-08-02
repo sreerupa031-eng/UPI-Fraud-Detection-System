@@ -1,6 +1,8 @@
 # UPI Fraud Detection and Analytics Dashboard
 
-📊 [**Open the Power BI Dashboard**](dashboard.pbix) *(requires Power BI Desktop)*
+![Dashboard](dashboard_preview.png)
+
+📊 [**Open the full interactive Power BI Dashboard**](dashboard.pbix) *(requires Power BI Desktop)*
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-red?logo=streamlit)
@@ -51,6 +53,12 @@ Run it locally with:
 ```bash
 streamlit run app.py
 ```
+
+### Live Demo
+
+![Streamlit Fraud Detection Demo](streamlit_demo.png)
+
+Example: a transaction tested against a known fraud pattern, correctly flagged with 64% confidence.
 
 ---
 
