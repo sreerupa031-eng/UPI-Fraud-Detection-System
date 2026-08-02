@@ -1,0 +1,8 @@
+venv/
+**pycache**/
+.ipynb_checkpoints/
+*.pkl
+
+data/raw/creditcard.csv
+data/raw/
+data/processed/
