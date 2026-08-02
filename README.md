@@ -1,6 +1,6 @@
 # UPI Fraud Detection and Analytics Dashboard
 
-![Dashboard](dashboard.png)
+📊 [**Open the Power BI Dashboard**](dashboard.pbix) *(requires Power BI Desktop)*
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-red?logo=streamlit)
